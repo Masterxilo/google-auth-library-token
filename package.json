@@ -14,7 +14,7 @@
     "package": "pkg --out-path ./dist --targets node12-win,node12-linux,node12-alpine --public --options async-stack-traces ./package.json"
   },
   "author": "Paul Frischknecht",
-  "license": "WTFPL",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "google-auth-library": "^7.11.0"
   },
